@@ -1,6 +1,7 @@
 package DartIn_App;
 
 import javax.swing.*;
+import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
@@ -11,11 +12,24 @@ public class Home extends Window{
     private JButton btnLogin;
     private JButton btnRegister;
     private JButton btnQuit;
+    private JLabel lblBar;
+    private JLabel lblDescription;
+    private JPanel pBar;
+    private JPanel pBtns;
+    private JPanel pLogo;
+    private JLabel lblLogo;
 
     public Home(){
         super();
         setContentPane(pMain);
-        setVisible(true);
+
+        ImageIcon original = (ImageIcon) lblLogo.getIcon();
+        Image scaled = original.getImage().getScaledInstance(300, -1, Image.SCALE_SMOOTH);
+        lblLogo.setIcon(new ImageIcon(scaled));
+
+        ((RoundedBtns) btnLogin).setBorderColor(new Color(230, 238, 248));
+        ((RoundedBtns) btnQuit).setBorderColor(new Color(230, 238, 248));
+        ((RoundedBtns) btnRegister).setBorderColor(new Color(21, 106, 50));
 
         btnLogin.addActionListener(new ActionListener() {
             @Override
@@ -25,6 +39,7 @@ public class Home extends Window{
             }
         });
 
+
         btnRegister.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
@@ -33,11 +48,15 @@ public class Home extends Window{
             }
         });
 
-        btnQuit.addActionListener(new ActionListener() {
-            @Override
-            public void actionPerformed(ActionEvent e) {
-                setDefaultCloseOperation(Window.EXIT_ON_CLOSE);
-            }
-        });
+        btnQuit.addActionListener(e -> System.exit(0));
+
+        setVisible(true);
+    }
+
+    private void createUIComponents() {
+        // TODO: place custom component creation code here
+        btnLogin = new RoundedBtns("Log in", 20);
+        btnRegister = new RoundedBtns("Register", 20);
+        btnQuit = new RoundedBtns("Quit", 20);
     }
 }
