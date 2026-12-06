@@ -15,9 +15,10 @@ public class Home extends Window{
     private JLabel lblBar;
     private JLabel lblDescription;
     private JPanel pBar;
-    private JPanel pBtns;
+    private JPanel pBtnQuit;
     private JPanel pLogo;
     private JLabel lblLogo;
+    private JPanel pBtns;
 
     public Home(){
         super();
@@ -55,8 +56,8 @@ public class Home extends Window{
 
     private void createUIComponents() {
         // TODO: place custom component creation code here
-        btnLogin = new RoundedBtns("Log in", 20);
-        btnRegister = new RoundedBtns("Register", 20);
-        btnQuit = new RoundedBtns("Quit", 20);
+        btnLogin = new RoundedBtns("Log in", 50);
+        btnRegister = new RoundedBtns("Register", 50);
+        btnQuit = new RoundedBtns("Quit", 50);
     }
 }

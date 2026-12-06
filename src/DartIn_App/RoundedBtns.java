@@ -6,7 +6,7 @@ import java.awt.*;
 public class RoundedBtns extends JButton {
     private final int radius;
     private Color borderColor = null;
-    private int borderWidth = 2;
+    private int borderWidth = 5;
 
     public RoundedBtns(String text, int radius) {
         super(text);

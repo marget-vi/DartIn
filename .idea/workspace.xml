@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="d2d889b2-088d-4504-8db0-9c668dbe5dd4" name="Changes" comment="Adding initial structure of DartIn app.">
-      <change afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/DartIn_App/RoundedBtns.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DartIn.iml" beforeDir="false" afterPath="$PROJECT_DIR$/DartIn.iml" afterDir="false" />
+    <list default="true" id="d2d889b2-088d-4504-8db0-9c668dbe5dd4" name="Changes" comment="Starting the GUI for the homepage.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/DartIn_App/Home.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/DartIn_App/Home.form" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/DartIn_App/Home.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/DartIn_App/Home.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DartIn_App/RoundedBtns.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/DartIn_App/RoundedBtns.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DartIn_App/Window.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/DartIn_App/Window.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -64,11 +63,19 @@
       <option name="project" value="LOCAL" />
       <updated>1795980762005</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Starting the GUI for the homepage.">
+      <created>1796580158759</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796580158759</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Adding initial structure of DartIn app." />
-    <option name="LAST_COMMIT_MESSAGE" value="Adding initial structure of DartIn app." />
+    <MESSAGE value="Starting the GUI for the homepage." />
+    <option name="LAST_COMMIT_MESSAGE" value="Starting the GUI for the homepage." />
   </component>
 </project>
